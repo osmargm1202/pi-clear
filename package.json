@@ -1,0 +1,40 @@
+{
+  "name": "pi-clear",
+  "version": "0.1.0",
+  "description": "ORGM Pi clear package.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osmargm1202/pi-clear.git"
+  },
+  "bugs": {
+    "url": "https://github.com/osmargm1202/pi-clear/issues"
+  },
+  "homepage": "https://github.com/osmargm1202/pi-clear#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "orgm",
+    "clear"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.*",
+    "pack:check": "npm pack --dry-run"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/clear.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^0.79.0"
+  }
+}
