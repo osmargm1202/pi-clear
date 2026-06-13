@@ -11,7 +11,7 @@ export default function (pi: ExtensionAPI) {
 
 			const currentSessionFile = ctx.sessionManager.getSessionFile();
 			const successMessage = currentSessionFile
-				? "Started a fresh session. Previous session preserved for /orgm-sessions recovery."
+				? "Started a fresh session. Previous session preserved for /orgm-resume recovery."
 				: "Started a fresh session";
 			const result = await ctx.newSession({
 				parentSession: currentSessionFile,
